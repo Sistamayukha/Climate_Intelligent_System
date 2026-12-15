@@ -1,4 +1,4 @@
-#Climate Intelligence System
+[#Climate Intelligence System
 
 An end-to-end NLP pipeline that automatically extracts structured 
 knowledge from scientific climate literature and organizes it into 
@@ -448,3 +448,4 @@ Open: `http://localhost:5000`
 
 ## LLM Use Statement
 Claude (Anthropic) was used as a documentation and coding(Syntax errors and Debugging code errors) assistant throughout implementation. All technical design decisions, model architecture choices, dataset selection, and experimental results were independently developed and validated by us.
+](https://laramartin.net/neurosymbolic-text-gen/homeworks/project/project-final.html)
